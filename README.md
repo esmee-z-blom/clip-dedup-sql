@@ -1,0 +1,1 @@
+Window-function SQL query that deduplicates clipboard history entries loaded from YAML exports into plain text lines for quiet CLI pipelines.
